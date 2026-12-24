@@ -87,15 +87,14 @@
 <section id="download"><div class="container"><div class="row gx-4 gx-lg-5 gy-5">
   <div class="col-lg-6"><div class="get">
     <h2>Download Studio for Mac</h2>
-    <p>Free, with every feature and no licence key. This is an early release.</p>
+    <p>Free for the ApiLogicServer community, with every feature and no licence key. This is an early release.</p>
     <!-- download:start (tools/set_download.py replaces everything down to download:end) -->
     <p><a class="btn-main" href="downloads/Imagery-LogicBank-Studio-0.9.1.dmg">Download Studio 0.9.1 (DMG, 6 MB)</a></p>
     <p class="soft">For Apple Silicon Macs. SHA-256: <code>d1bdf333bb0bdd31944fdd7cd989916328651afee9ba9a69af1a86ed27f68ba0</code></p>
     <!-- download:end -->
     <table class="mt-3"><tbody>
-      <tr><th scope="row">Mac</th><td>macOS 12 or newer</td></tr>
-      <tr><th scope="row">Python</th><td>3.10 or newer, from python.org or Homebrew (the one that comes with macOS is too old)</td></tr>
-      <tr><th scope="row">ApiLogicServer</th><td>17.4.11 or newer. The setup can install it for you.</td></tr>
+      <tr><th scope="row">Mac</th><td>Apple Silicon, macOS 13 or newer</td></tr>
+      <tr><th scope="row">To install first</th><td>Nothing. Python and ApiLogicServer 17.6.4 come inside the app.</td></tr>
       <tr><th scope="row">Assistant</th><td>The coding assistant you already use, for the rule code</td></tr>
     </tbody></table>
   </div></div>
@@ -103,11 +102,11 @@
     <h3>Setting it up</h3>
     <ol class="steps">
       <li>Open the DMG and drag Imagery LogicBank Studio to Applications.</li>
-      <li>Open the app. Choose which Python environment it should use, or let it make its own, and choose your password.</li>
-      <li>Press <strong>Set up Studio</strong>. It takes a few minutes if ApiLogicServer has to be downloaded.</li>
+      <li>Open the app. Choose your password. (If you would rather use an ApiLogicServer you already have, there is a link for that.)</li>
+      <li>Press <strong>Set up Studio</strong>. It takes about a minute and needs no internet.</li>
       <li>Sign in as <code>admin1</code>, open the sample project and write a rule.</li>
     </ol>
-    <img class="shot mt-4" loading="lazy" src="images/setup.webp" width="1800" height="1802" alt="The setup window: the Python environments found on the Mac, the administrator's password, and starting at login">
+    <img class="shot mt-4" loading="lazy" src="images/setup.webp" width="1800" height="1110" alt="The setup window: everything is included; the administrator's password, and starting at login">
   </div>
 </div></div></section>
 
@@ -116,7 +115,7 @@
   <div class="col-lg-8">
     <details><summary>Do I need an ApiLogicServer project?</summary><p>To put your own rules under review, yes: Studio is for the rules of ApiLogicServer applications. A sample project comes with it, so you can look around first.</p></details>
     <details><summary>Can it take in the rules I already have?</summary><p>Yes. An administrator can bring in the rules from a project's code, and they then go through review like any other.</p></details>
-    <details><summary>Does anything leave my Mac?</summary><p>Studio and its database run on your Mac. It goes online to download ApiLogicServer during setup, and for services you set up yourself in Settings, such as GitHub. With ApiLogicServer 17.5.24 or earlier and your own OpenAI key there is also a Generate button, which has ApiLogicServer ask OpenAI for the code.</p></details>
+    <details><summary>Does anything leave my Mac?</summary><p>Studio and its database run on your Mac. Setting it up needs no internet. It goes online only for services you set up yourself in Settings, such as GitHub. With ApiLogicServer 17.5.24 or earlier and your own OpenAI key there is also a Generate button, which has ApiLogicServer ask OpenAI for the code.</p></details>
     <details><summary>Is it open source?</summary><p>Yes. The application is under the GNU GPL, version 2, and its libraries, scripts and themes are under the MIT licence. The download holds the program without its source; <a href="https://imagery-business-systems.com">ask us</a> and we will send you the source for that release.</p></details>
     <details><summary>Is there a Windows or Linux version?</summary><p>Not on this page yet. The Mac comes first.</p></details>
   </div>
