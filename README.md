@@ -9,6 +9,7 @@ One page: what Studio is, and the free Mac download. Plain files, served by GitH
 | `css/site.css` | layout and type; uses the themes' tokens, holds no colours |
 | `vendor/bootstrap/` | Bootstrap 5.3.3 (MIT) |
 | `fonts/` | Space Grotesk, Inter, JetBrains Mono (SIL Open Font License) |
+| `videos/`, `js/play-once.js` | the teaser and its first picture; it starts once, after the visitor scrolls to it, and never loops |
 | `downloads/` | the DMG, once it is signed, and the two guides |
 
 Look at it locally: `python3 -m http.server` in this folder, then http://localhost:8000.
