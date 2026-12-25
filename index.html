@@ -16,12 +16,12 @@
 <link rel="stylesheet" href="css/themes.css">
 <link rel="stylesheet" href="css/site.css">
 <script src="js/theme.js"></script>
-<script src="js/play-once.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to the content</a>
 <div class="band top">
   <header class="container masthead">
+    <a class="home" href="https://thomasgpeters.github.io/imagery-business-systems-site/" aria-label="Imagery Business Systems home page"><span aria-hidden="true">&larr;</span> <span class="wide">Imagery </span>Home</a>
     <a class="brand" href="#main"><img src="images/imagery_mark_white.png" alt="">Imagery LogicBank Studio</a>
     <nav aria-label="Main">
       <a href="#how">How it works</a><a href="#download">Download</a><a href="#questions">Questions</a>
@@ -61,6 +61,31 @@
     <video class="shot" data-play-once controls muted playsinline preload="metadata" poster="videos/LogicBank-Studio-teaser.jpg" width="1920" height="1080" src="videos/LogicBank-Studio-teaser.mp4" aria-label="A rule in Studio, in twenty seconds: written in plain language, its code checked, reviewed and approved"><a href="videos/LogicBank-Studio-teaser.mp4">Watch the video (MP4)</a></video>
     <figcaption class="soft">Twenty seconds. It starts without sound; the speaker button turns the music on.</figcaption>
   </figure>
+  <div id="rules-demo" class="feature" hidden>
+    <h2>Four sentences run this order desk</h2>
+    <p>Alice may owe up to 1,000. Try to sell her more coffee, then ship an order and try again.</p>
+    <div class="row g-4 mt-1">
+      <div class="col-lg-6"><div class="get h-100">
+        <div class="order" data-order><div><strong>Order 1</strong><br><span class="soft">Coffee, 40 each</span></div>
+          <div class="stepper"><button type="button" data-step="-1" aria-label="Order 1: one fewer">&minus;</button><span class="count" aria-live="polite"></span><button type="button" data-step="1" aria-label="Order 1: one more">+</button></div>
+          <div class="total"></div><label><input type="checkbox"> Shipped</label></div>
+        <div class="order" data-order><div><strong>Order 2</strong><br><span class="soft">Tea, 25 each</span></div>
+          <div class="stepper"><button type="button" data-step="-1" aria-label="Order 2: one fewer">&minus;</button><span class="count" aria-live="polite"></span><button type="button" data-step="1" aria-label="Order 2: one more">+</button></div>
+          <div class="total"></div><label><input type="checkbox"> Shipped</label></div>
+        <div class="owes"><span>Alice owes</span><span><strong class="balance"></strong> of 1,000</span></div>
+        <div class="gauge" aria-hidden="true"><i></i></div>
+        <p class="say-so mb-0" role="status"></p>
+      </div></div>
+      <div class="col-lg-6"><ol class="ruleset">
+        <li data-rule="amount">An item's amount is its quantity times its price.</li>
+        <li data-rule="total">An order's total is the sum of its items' amounts.</li>
+        <li data-rule="balance">A customer's balance is the sum of the order totals that are not shipped.</li>
+        <li data-rule="limit">A customer's balance must not be more than the credit limit.</li>
+      </ol>
+      <p class="soft">Nobody wrote code for "one more", "one fewer" or "shipped". LogicBank works out which rules a change touches, and in what order. Studio is where you write those sentences, test them and get them approved.</p></div>
+    </div>
+    <p class="soft mb-0 mt-3">A small copy with made-up numbers, worked out in this page.</p>
+  </div>
   <div class="row g-4 g-lg-5 align-items-center feature">
     <div class="col-lg-5"><h2>Write it the way you would say it</h2>
       <p>Studio reads your project's model and suggests as you type: tables, columns, parents and children that exist. Start with a word like “sum” or “must” and it lays out the sentence for you to fill in.</p></div>
@@ -78,7 +103,7 @@
       <p>If your organization needs more, a policy can ask for passing tests, a change ticket or a second approval from compliance. Reports print or save as PDF.</p></div>
     <div class="col-lg-7"><img class="shot" loading="lazy" src="images/review-decision.webp" width="1154" height="780" alt="A reviewer's decision: approve, request changes or reject, with a note"></div>
   </div>
-</div></section>
+</div><script src="js/play-once.js" defer></script><script src="js/rules-demo.js" defer></script></section>
 
 <section class="boundary"><div class="container">
   <h2 class="mb-4">What Studio leaves alone</h2>
