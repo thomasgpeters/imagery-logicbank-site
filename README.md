@@ -7,6 +7,7 @@ One page: what Studio is, and the free Mac download. Plain files, served by GitH
 | `index.html` | the page |
 | `css/themes.css` | the colours of each theme: Base (follows the computer), Light, Dark, Colorful |
 | `css/site.css` | layout and type; uses the themes' tokens, holds no colours |
+| `js/contact.js`, `css/contact.css` | the contact form, also asked before a DMG download; copied from `imagery-business-systems-site`, change it there |
 | `vendor/bootstrap/` | Bootstrap 5.3.3 (MIT) |
 | `fonts/` | Space Grotesk, Inter, JetBrains Mono (SIL Open Font License) |
 | `downloads/` | the DMG, once it is signed, and the two guides |
