@@ -5,6 +5,7 @@ One page: what Studio is, and the free Mac download. Plain files, served by GitH
 | | |
 |---|---|
 | `index.html` | the page |
+| `js/rules-demo.js` | "Four sentences run this order desk": four rules worked out in the page |
 | `css/themes.css` | the colours of each theme: Base (follows the computer), Light, Dark, Colorful |
 | `css/site.css` | layout and type; uses the themes' tokens, holds no colours |
 | `vendor/bootstrap/` | Bootstrap 5.3.3 (MIT) |
