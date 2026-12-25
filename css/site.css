@@ -54,6 +54,7 @@ section { padding:clamp(3rem,7vw,5.5rem) 0; }
 }
 
 /* What it does */
+.film { max-width:960px; margin-inline:auto; margin-bottom:0; } .film video { aspect-ratio:16/9; } .film figcaption { margin-top:.8rem; font-size:.95rem; }
 .feature + .feature { margin-top:clamp(3rem,7vw,5.5rem); }
 .boundary { background:var(--panel); border-block:1px solid var(--line); }
 .boundary dt { font-family:"Space Grotesk",sans-serif; font-size:1.15rem; margin-bottom:.3rem; } .boundary dd { color:var(--soft); margin:0; }
